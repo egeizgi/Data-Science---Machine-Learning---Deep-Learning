@@ -1,6 +1,6 @@
 # Scope of the Repository
 
-The main purpose of this repo is to create a collection of my studies about data science, machine learning and deep learning. The curriculum of the course mostly follows the order of the [geeksforgeeks.com](https://www.geeksforgeeks.org/machine-learning/ai-ml-and-data-science-tutorial-learn-ai-ml-and-data-science/) with proper cititations. 
+The main purpose of this repo is to create a collection of my studies about data science, machine learning and deep learning. The curriculum of the course mostly follows the order of the [geeksforgeeks.org](https://www.geeksforgeeks.org/machine-learning/ai-ml-and-data-science-tutorial-learn-ai-ml-and-data-science/) with proper citations. 
 
 # Contents
 
