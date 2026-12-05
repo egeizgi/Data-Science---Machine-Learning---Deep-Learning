@@ -6,8 +6,8 @@ The main purpose of this repo is to create a collection of my studies about data
 
 - [1-) Math For Data Science](./Math%20For%20Data%20Science/)
   - [1.1-) Linear Algebra For Machine Learning](./Math%20For%20Data%20Science/Linear%20Algebra%20For%20Machine%20Learning/)
-    - [1.1.1-) Vectors](./Math%20For%20Data%20Science/Linear%20Algebra%20For%20Machine%20Learning/Vectors/)(in progress)
-    - [1.1.2-) Matrices](./Math%20For%20Data%20Science/Linear%20Algebra%20For%20Machine%20Learning/Matrices/)(will be uploaded)
+    - [1.1.1-) Vectors](./Math%20For%20Data%20Science/Linear%20Algebra%20For%20Machine%20Learning/Vectors/)(completed)
+    - [1.1.2-) Matrices](./Math%20For%20Data%20Science/Linear%20Algebra%20For%20Machine%20Learning/Matrices/)(in progress)
     - [1.1.3-) Operations in Linear Algebra](./Math%20For%20Data%20Science/Linear%20Algebra%20For%20Machine%20Learning/Operations%20in%20Linear%20Algebra/)(will be uploaded)
     - [1.1.4-) Linear Transformations](./Math%20For%20Data%20Science/Linear%20Algebra%20For%20Machine%20Learning/Linear%20Transformations/)(will be uploaded)
     - [1.1.5-) Matrix Operations](./Math%20For%20Data%20Science/Linear%20Algebra%20For%20Machine%20Learning/Matrix%20Operations/)(will be uploaded)
