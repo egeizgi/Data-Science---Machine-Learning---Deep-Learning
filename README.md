@@ -13,7 +13,7 @@ The main purpose of this repo is to create a collection of my studies about data
     - [1.1.5-) Matrix Operations](./Math%20For%20Data%20Science/Linear%20Algebra%20For%20Machine%20Learning/Matrix%20Operations/)(completed)
     - [1.1.6-) Eigenvalues and Eigenvectors](./Math%20For%20Data%20Science/Linear%20Algebra%20For%20Machine%20Learning/Eigenvalues%20and%20Eigenvectors/)(completed)
     - [1.1.7-) Solving Linear Systems of Equations](./Math%20For%20Data%20Science/Linear%20Algebra%20For%20Machine%20Learning/Solving%20Linear%20Systems%20of%20Equations/)(completed)
-    - [1.1.8-) Applications](./Math%20For%20Data%20Science/Linear%20Algebra%20For%20Machine%20Learning/Applications/)(in progress)
+    - [1.1.8-) Applications](./Math%20For%20Data%20Science/Linear%20Algebra%20For%20Machine%20Learning/Applications/)(completed)
 - 2-) Exploratory Data Analysis (will be uploaded)
 - 3-) Data Analysis (will be uploaded)
 - 4-) Data Visualization (will be uploaded)
